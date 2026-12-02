@@ -2,24 +2,60 @@
 title: "Les cidres"
 ---
 
+:::::: columns
+::: {.column width="55%"}
+L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne cidredie artisanale du Finistère**, pour allier savoir-faire artisanaux et la qualité du terroir breton.
+:::
 
-
-
-:::: {.columns}
+::: {.column width="5%"}
+:::
 
 ::: {.column width="40%"}
 ![](img/cidre/kerne.jpeg)
+:::
+::::::
+
+:::::: columns
+::: {.column width="40%"}
+![](img/cidre/cidre.jpeg)
 :::
 
 ::: {.column width="10%"}
 :::
 
 ::: {.column width="50%"}
-L'ensemble de nos cidre proviennent de la cidrerie Kerné, la plus ancienne cidredie artisanale du Finistère, pour allier savoir-faire artisanaux et la qualité du terroir breton.
+# Les Cidre
 
-**Les Bouteilles**  
-    - **Cidre brut 75ml**: 10 participation Spipoll  
-    - **Cidre doux 75ml**: 10 participation Spipoll
+|                     |      |                           |
+|:-------------------:|:----:|:-------------------------:|
+| Cidre brut          | 75ml |  10 collections Spipoll   |
+| Cidre doux          | 75ml |  10 collections Spipoll   |
+| Cidre rosé          | 75ml | 4 participations STOC-EPS |
+|   Poiré             | 75ml |   6 participations SdmR   |
+| Cidre brut pression | 20ml |  3 collections Spipoll    |
+| Cidre brut pression | 20ml |  3 collections Spipoll    |
+:::
+::::::
+
+:::::: columns
+::: {.column width="50%"}
+# Les Soft
+
+|             |        |                        |
+|:-----------:|:------:|:----------------------:|
+| Eau plate   |  1l    | gratuit                |
+| Eau gazeuze |  1l    | gratuit                |
+|   Soda      |  30ml  | 2 participations SdmR  |
+|   Sirop     |  20ml  | 2 participations SdmR  |
+|   Thé       |  tasse | 2 participations SdmR  |
+|   Café      |  75ml  | 2 participations SdmR  |
+
 :::
 
-::::
+::: {.column width="10%"}
+:::
+
+::: {.column width="40%"}
+![](img/cidre/bols.jpeg)
+:::
+::::::
