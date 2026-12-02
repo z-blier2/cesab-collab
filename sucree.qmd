@@ -2,6 +2,29 @@
 title: "Les crêpes sucrées"
 ---
 
-This is a Quarto website.
+Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter.\
+\
+*Toutes nos crêpes sucrées sont disponibles sur froment ou sur blé noir*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Les incontournables
+
+:::: columns
+::: {.column width="80%"}
+|                                          |     |
+|------------------------------------------|-----|
+| La Tiphaine: Beurre salé-sucre           | ... |
+| La Ferdi: Caramel beurre salé - chocolat |     |
+| La Zoé: Beurre-sucre-citron              |     |
+| La Anaïs: Crème de marron                |     |
+
+:::
+::::
+
+::: {.column width="20%"}
+:::
+
+\:::::::
+
+# Nos kouign
+
+Spécialités du pays Bigouden, les kouign **ne sont pas des pancakes**.

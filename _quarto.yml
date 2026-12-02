@@ -14,6 +14,14 @@ website:
         text: Les sucrées
       - href: cidre.qmd
         text: Les cidres
+  # body-footer:
+  #   Cette page vous est proposée par <email>
+  announcement: 
+   icon: info-circle
+   dismissable: true
+   content: "**Ouverture prochaine** La vigie-crêperie ouvrira prochainement ses portes. Soyez patient.es!"
+   type: primary
+   position: below-navbar
 
 format:
   html:
