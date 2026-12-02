@@ -2,6 +2,24 @@
 title: "Les cidres"
 ---
 
-This is a Quarto website.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+
+:::: {.columns}
+
+::: {.column width="40%"}
+![](img/cidre/kerne.jpeg)
+:::
+
+::: {.column width="10%"}
+:::
+
+::: {.column width="50%"}
+L'ensemble de nos cidre proviennent de la cidrerie Kerné, la plus ancienne cidredie artisanale du Finistère, pour allier savoir-faire artisanaux et la qualité du terroir breton.
+
+**Les Bouteilles**  
+    - **Cidre brut 75ml**: 10 participation Spipoll  
+    - **Cidre doux 75ml**: 10 participation Spipoll
+:::
+
+::::
