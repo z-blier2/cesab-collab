@@ -1,5 +1,5 @@
 ---
-title: "Les cidres"
+title: <span class="text-primary">Nos boissons </span>
 ---
 
 :::::: columns
@@ -24,31 +24,36 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 :::
 
 ::: {.column width="50%"}
-# Les Cidre
+# <span class="text-primary"> Les Cidres </span>
 
-|                     |      |                           |
-|:-------------------:|:----:|:-------------------------:|
-| Cidre brut          | 75ml |  10 collections Spipoll   |
-| Cidre doux          | 75ml |  10 collections Spipoll   |
-| Cidre rosé          | 75ml | 4 participations STOC-EPS |
-|   Poiré             | 75ml |   6 participations SdmR   |
-| Cidre brut pression | 20ml |  3 collections Spipoll    |
-| Cidre brut pression | 20ml |  3 collections Spipoll    |
+|                     |      |     |
+|:--------------------|:----:|:---:|
+| **Cidre brut**          | 75ml | 15€ |
+| **Cidre doux**          | 75ml | 15€ |
+| **Cidre rosé**          | 75ml | 17€ |
+| **Poiré**               | 75ml | 15€ |
+| **Cidre brut pression** | 20ml | 5€  |
+| **Cidre brut pression** | 20ml | 5€  |
+| **Chouchen bouteille**  | 75ml | 25€ |
+| **Chouchen verre**      | 20ml | 5€  |
+: {tbl-colwidths="[70, 15, 15]" .hover}
 :::
 ::::::
 
 :::::: columns
 ::: {.column width="50%"}
-# Les Soft
+# <span class="text-primary"> Les Soft </span>
 
-|             |        |                        |
-|:-----------:|:------:|:----------------------:|
-| Eau plate   |  1l    | gratuit                |
-| Eau gazeuze |  1l    | gratuit                |
-|   Soda      |  30ml  | 2 participations SdmR  |
-|   Sirop     |  20ml  | 2 participations SdmR  |
-|   Thé       |  tasse | 2 participations SdmR  |
-|   Café      |  75ml  | 2 participations SdmR  |
+|             |        |         |
+|:**------------**|:------:|:-------:|
+| Eau plate   |  1l    | Offert  |
+| Eau gazeuze |  1l    | Offert  |
+| Breizh-Cola |  30ml  | 2€      |
+| Sirop       |  20ml  | 2€      |
+| Thé         |  tasse | 2€      |
+| Café        |  75ml  | 2€      |
+
+: {tbl-colwidths="[70, 15, 15]" .hover}
 
 :::
 
@@ -59,3 +64,18 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 ![](img/cidre/bols.jpeg)
 :::
 ::::::
+
+
+Texte normal.
+
+<span class="text-primary">Texte en couleur principale</span>
+
+<span class="text-success">Texte en vert</span>
+
+<span class="text-danger">Texte en rouge</span>
+
+<span class="text-warning">Texte en orange</span>
+
+<span class="text-info">Texte en bleu clair</span>
+
+<span class="text-muted">Texte discret</span>
