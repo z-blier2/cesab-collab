@@ -7,13 +7,17 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: salee.qmd
+        text: Les Salées
+      - href: sucree.qmd
+        text: Les sucrées
+      - href: cidre.qmd
+        text: Les cidres
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - minty
     css: styles.css
     toc: true
 
