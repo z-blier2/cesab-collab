@@ -4,6 +4,7 @@ project:
 website:
   title: "Vigie-Crêperie"
   navbar:
+    logo: img/logo_vn.png
     left:
       - href: index.qmd
         text: Home
