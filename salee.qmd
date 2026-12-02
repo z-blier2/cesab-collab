@@ -2,6 +2,44 @@
 title: "Les Crepes salées"
 ---
 
-This is a Quarto website.
+Une recette ancestrale de galette transmise de générationn en génration. Galettes faites avec **amour** et beaucoup de **beurre** ! 
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Les incontournables
+Des classiques parmi les classiques
+
+::: {.list-table header-rows=0}
+- - jambon, emmental 
+  - 2€
+
+- - jambon, oeuf, emmental 
+  - 2,5€
+
+- - jambon oeuf, champignon, emmental
+  - 3€
+
+- - oeuf, champignon, emmental
+  - 3€
+
+- - chèvre, épinard, oeuf
+  - 3€
+
+- - chèvre, miel, noix 
+  - 3€
+:::
+
+## Les gourmandes
+Pour les papilles les plus aiguisées
+
+::: {.list-table header-rows=0}
+- - emmental, gorgonzola, mozzarella, chèvre 
+  - 5€
+
+- - champignon, chèvre, poivrons, oignons 
+  - 5€
+
+- - ratatouille, oeuf, chèvre   
+  - 5,5€
+
+- - à composer sois même (5 ingrédients)  
+  - 6€
+:::
