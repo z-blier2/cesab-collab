@@ -1,0 +1,8 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+pkgs|object|9e33b4880bad7470
+simulate_consumer|function|1e21b23ee65e937b
+add_age|function|90fa63af666bec3f
+food_lover_salt_sugar|function|6ce1b0425914db5b
+data_customer|stem|367ae38eaf3d2c45|6d97743ead70df77|4b31b60c430b81e3|-45336738||t20790.6470041222s|s16485b|16485|rds|local|vector|||0.19||
+data_customer_with_age|stem|be8b874c055619e6|7358f48581c7f4f6|d114c50acda81b66|1413217118||t20790.6470065647s|s18059b|18059|rds|local|vector|||0.01||
+food_lover_salt_or_sugar|stem||91a9b76d0b1fefce|f2740c7603668c4c|-398181694||t20790.6470092937s||0|rds|local|vector|||0||could not find function 'food_lover_models_salt_or_sugar'
