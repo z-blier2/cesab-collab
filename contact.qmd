@@ -1,0 +1,13 @@
+---
+title: "Contactez nous"
+---
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+
+```{r, echo=FALSE}
+source(here::here("analyses", "contact_webpage.R"))
+create_interactive_map(longitude=longitude, latitude=latitude)
+```
