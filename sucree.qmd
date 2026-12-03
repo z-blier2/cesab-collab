@@ -1,5 +1,6 @@
 ---
 title: "Les crêpes sucrées"
+    
 ---
 
 Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter.\
@@ -12,19 +13,30 @@ Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter.\
 ::: {.column width="80%"}
 |                                          |     |
 |------------------------------------------|-----|
-| La Tiphaine: Beurre salé-sucre           | ... |
+| La Lise: Beurre-sucre               |     |
+| La Tiphaine: Beurre-sucre (supplément beurre)   | ... |
 | La Ferdi: Caramel beurre salé - chocolat |     |
 | La Zoé: Beurre-sucre-citron              |     |
 | La Anaïs: Crème de marron                |     |
-
+| La Pauline: Chocolat noir             |     |
+| La Lucie: Frangipane           |     |
 :::
-::::
 
 ::: {.column width="20%"}
+![](img/crepe_sucre.png){fig-alt="Image de crêpe sucrée" fig-align="center"}
 :::
 
-\:::::::
+::::
 
-# Nos kouign
 
-Spécialités du pays Bigouden, les kouign **ne sont pas des pancakes**.
+# Les kouign
+
+Spécialités du pays Bigouden, les kouign **ne sont pas des pancakes**. Contrairement à leurs homologues anglo-saxons qui contiennent de la levure chimique, l'utilisation de la levure boulangère leur confère un moelleux unique et un goût brioché caractéristique.
+
+![](img/kouign.png){fig-alt="Image de kouing"}
+
+|                                          |     |
+|------------------------------------------|-----|
+| Sucre              |     |
+| Caramel              |     |
+| Chocolat              |     |
