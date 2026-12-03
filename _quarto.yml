@@ -9,7 +9,7 @@ website:
       - href: index.qmd
         text: Home
       - href: salee.qmd
-        text: Les Salées
+        text: Les salées
       - href: sucree.qmd
         text: Les sucrées
       - href: cidre.qmd
