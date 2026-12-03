@@ -4,7 +4,28 @@
     "href": "salee.html",
     "title": "Les Crepes salées",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Une recette ancestrale de galette transmise de générationn en génration. Galettes faites avec amour et beaucoup de beurre !"
+  },
+  {
+    "objectID": "salee.html#les-incontournables",
+    "href": "salee.html#les-incontournables",
+    "title": "Les Crepes salées",
+    "section": "Les incontournables",
+    "text": "Les incontournables\nDes classiques parmi les classiques\n\n\n\njambon, emmental\n2€\n\n\njambon, oeuf, emmental\n2,5€\n\n\njambon oeuf, champignon, emmental\n3€\n\n\noeuf, champignon, emmental\n3€\n\n\nchèvre, épinard, oeuf\n3€\n\n\nchèvre, miel, noix\n3€"
+  },
+  {
+    "objectID": "salee.html#les-gourmandes",
+    "href": "salee.html#les-gourmandes",
+    "title": "Les Crepes salées",
+    "section": "Les gourmandes",
+    "text": "Les gourmandes\nPour les papilles les plus aiguisées\n\n\n\nemmental, gorgonzola, mozzarella, chèvre\n5€\n\n\nchampignon, chèvre, poivrons, oignons\n5€\n\n\nratatouille, oeuf, chèvre\n\n5,5€\n\n\nsaucisse de Guéméné, oignons confits\n6€\n\n\nà composer sois même (5 ingrédients)\n\n6€"
+  },
+  {
+    "objectID": "salee.html#la-crêpe-du-moment",
+    "href": "salee.html#la-crêpe-du-moment",
+    "title": "Les Crepes salées",
+    "section": "La crêpe du moment !",
+    "text": "La crêpe du moment !\n\n\n\nbutternut, oignon, feta, roquette\n5€"
   },
   {
     "objectID": "about.html",
@@ -14,11 +35,25 @@
     "text": "About this site"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Vigie-Crêperie",
+    "objectID": "cidre.html",
+    "href": "cidre.html",
+    "title": "Nos boissons",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "L’ensemble de nos cidre proviennent de la cidrerie Kerné, la plus ancienne cidredie artisanale du Finistère, pour allier savoir-faire artisanaux et la qualité du terroir breton.\nTexte normal.\nTexte en couleur principale\nTexte en vert\nTexte en rouge\nTexte en orange\nTexte en bleu clair\nTexte discret"
+  },
+  {
+    "objectID": "cidre.html#les-cidres",
+    "href": "cidre.html#les-cidres",
+    "title": "Nos boissons",
+    "section": "Les Cidres",
+    "text": "Les Cidres\n\n\n\n\n\n\n\n\nCidre brut\n75ml\n15€\n\n\nCidre doux\n75ml\n15€\n\n\nCidre rosé\n75ml\n17€\n\n\nPoiré\n75ml\n15€\n\n\nCidre brut pression\n20ml\n5€\n\n\nCidre brut pression\n20ml\n5€\n\n\nChouchen bouteille\n75ml\n25€\n\n\nChouchen verre\n20ml\n5€"
+  },
+  {
+    "objectID": "cidre.html#les-soft",
+    "href": "cidre.html#les-soft",
+    "title": "Nos boissons",
+    "section": "Les Soft",
+    "text": "Les Soft\n\n\n\n\n\n\n\n\nEau plate\n1l\nOffert\n\n\nEau gazeuze\n1l\nOffert\n\n\nBreizh-Cola\n30ml\n2€\n\n\nSirop\n20ml\n2€\n\n\nThé\ntasse\n2€\n\n\nCafé\n75ml\n2€"
   },
   {
     "objectID": "sucree.html",
@@ -28,11 +63,18 @@
     "text": "Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter. D’après la recette originale Krampouz.\n\nToutes nos crêpes sucrées sont disponibles sur froment ou sur blé noir"
   },
   {
-    "objectID": "cidre.html",
-    "href": "cidre.html",
-    "title": "Nos boissons ",
+    "objectID": "sucree.html#les-incontournables",
+    "href": "sucree.html#les-incontournables",
+    "title": "Les crêpes sucrées",
+    "section": "Les incontournables",
+    "text": "Les incontournables\n\n\n\n\n\nLa Lise: Beurre-sucre\n\n\n\nLa Tiphaine: Beurre-sucre (supplément beurre)\n…\n\n\nLa Ferdi: Caramel beurre salé - chocolat\n\n\n\nLa Zoé: Beurre-sucre-citron\n\n\n\nLa Anaïs: Crème de marron\n\n\n\nLa Pauline: Chocolat noir\n\n\n\nLa Lucie: Frangipane"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Vigie-Crêperie",
     "section": "",
-    "text": "L’ensemble de nos cidre proviennent de la cidrerie Kerné, la plus ancienne cidredie artisanale du Finistère, pour allier savoir-faire artisanaux et la qualité du terroir breton.\n\n\n\n\n\n\n\n\n\n\n\n\n\n Les Cidres \n\n\n\n\n\n\n\n\nCidre brut\n75ml\n15€\n\n\nCidre doux\n75ml\n15€\n\n\nCidre rosé\n75ml\n17€\n\n\nPoiré\n75ml\n15€\n\n\nCidre brut pression\n20ml\n5€\n\n\nCidre brut pression\n20ml\n5€\n\n\nChouchen bouteille\n75ml\n25€\n\n\nChouchen verre\n20ml\n5€\n\n\n\n\n\n\n\n\n\n Les Soft \n            | | |\n|:————|:——:|:——-:| | Eau plate | 1l | Offert | | Eau gazeuze | 1l | Offert | | Breizh-Cola | 30ml | 2€ | | Sirop | 20ml | 2€ | | Thé | tasse | 2€ | | Café | 75ml | 2€ |\n: {tbl-colwidths=“[70, 15, 15]” .hover}\n\n\n\n\n\n\n\nTexte normal.\nTexte en couleur principale\nTexte en vert\nTexte en rouge\nTexte en orange\nTexte en bleu clair\nTexte discret"
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   },
   {
     "objectID": "TO-DO.html",
@@ -47,12 +89,5 @@
     "title": "Vigie-Crêperie",
     "section": "",
     "text": "Il nous faut : - Un nom de crêperie - La carte avec les différentes crêpes sucrées, salées, les cidres. - Une carte des fournisseurs (c’est important). - des données simulées"
-  },
-  {
-    "objectID": "sucree.html#les-incontournables",
-    "href": "sucree.html#les-incontournables",
-    "title": "Les crêpes sucrées",
-    "section": "Les incontournables",
-    "text": "Les incontournables\n\n\n\n\n\nLa Lise: Beurre-sucre\n\n\n\nLa Tiphaine: Beurre-sucre (supplément beurre)\n…\n\n\nLa Ferdi: Caramel beurre salé - chocolat\n\n\n\nLa Zoé: Beurre-sucre-citron\n\n\n\nLa Anaïs: Crème de marron\n\n\n\nLa Pauline: Chocolat noir\n\n\n\nLa Lucie: Frangipane"
   }
 ]
