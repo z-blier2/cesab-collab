@@ -14,11 +14,16 @@ website:
         text: Les sucrées
       - href: cidre.qmd
         text: Les cidres
+      - href: recrutement.qmd
+        text: Recrutement
 
 format:
   html:
     theme:
-      - minty
+        light: flatly
+        dark: darkly
+    mainfont: cursive
+    fontsize: medium
     css: styles.css
     toc: true
 
