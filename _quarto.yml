@@ -14,6 +14,8 @@ website:
         text: Les sucrées
       - href: cidre.qmd
         text: Les cidres
+      - href: recrutement.qmd
+        text: Recrutement
       - href: contact.qmd
         text: Contactez nous
   # body-footer:
@@ -28,7 +30,10 @@ website:
 format:
   html:
     theme:
-      - minty
+        light: flatly
+        dark: darkly
+    mainfont: cursive
+    fontsize: medium
     css: styles.css
     toc: false
 
