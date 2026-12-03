@@ -1,0 +1,77 @@
+---
+title: "La team"
+format: html
+---
+
+# Rencontrez nous!
+
+```{dot}
+graph G {
+  layout=neato
+
+  Zoe [shape=diamond]
+  Ferdinand [shape=box]
+  Tiphaine [shape=circle]
+  Jonathan [shape = circle]
+  Marion [shape = circle]
+
+  Zoe -- {Jonathan, Ferdinand, Tiphaine, Marion} 
+  Ferdinand -- Serveur
+  }
+```
+
+# Qui fait quoi?
+```{dot}
+digraph D {
+
+  node [shape=plaintext fontname="Sans serif" fontsize="8"];
+
+  task_Zoe [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Zoe</b></td></tr>
+     <tr><td align="left">Propriétaire de la crêperie</td></tr>
+   </table>>];
+
+  task_Ferdinand [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Ferdinand</b></td></tr>
+     <tr><td align="left">Associé</td></tr>
+     <tr><td align="left">Dirige un serveur</td></tr>
+   </table>>];
+
+  task_Tiphaine [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Tiphaine</b></td></tr>
+     <tr><td align="left">Associée</td></tr>
+     <tr><td align="left"><font color="darkgreen">Créatrice de recette de crêpes</font></td></tr>
+   </table>>];
+
+  task_cuisinier [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Serveur</b></td></tr>
+     <tr><td align="left">...peut-être vous? On recrute!</td></tr>
+   </table>>];
+
+  task_Jonathan[ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Jonathan</b></td></tr>
+     <tr><td align="left">Associé</td></tr>
+     <tr><td align="left"><font color="red">Maintien site web</font></td></tr>
+   </table>>];
+
+  task_Marion[ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Marion</b></td></tr>
+     <tr><td align="left">Associée</td></tr>
+     <tr><td align="left"><font color="blue">RH</font></td></tr>
+   </table>>];
+
+
+  task_Zoe      -> task_Ferdinand;
+  task_Ferdinand -> task_cuisinier;
+  task_Zoe  -> task_Tiphaine;
+  task_Zoe       -> task_Jonathan;
+  task_Zoe        -> task_Marion;
+
+}
+```
