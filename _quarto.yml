@@ -16,6 +16,16 @@ website:
         text: Les cidres
       - href: recrutement.qmd
         text: Recrutement
+      - href: contact.qmd
+        text: Contactez nous
+  # body-footer:
+  #   Cette page vous est proposée par <email>
+  announcement: 
+   icon: info-circle
+   dismissable: true
+   content: "**Ouverture prochaine** La vigie-crêperie ouvrira prochainement ses portes. Soyez patient.es!"
+   type: primary
+   position: below-navbar
 
 format:
   html:
@@ -25,7 +35,7 @@ format:
     mainfont: cursive
     fontsize: medium
     css: styles.css
-    toc: true
+    toc: false
 
 
 

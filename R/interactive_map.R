@@ -1,0 +1,14 @@
+###################################################################
+#
+# functions to set up the contact webpage
+#
+###################################################################
+
+create_interactive_map <- function(longitude, latitude) {
+  library(leaflet)
+  map <- leaflet() |>
+    addTiles() |>
+    addMarkers(lng = longitude, lat = latitude) |>
+    setView(longitude, latitude, zoom = 15)
+  return(map)
+}
