@@ -1,7 +1,81 @@
 ---
-title: "Les cidres"
+title: Nos boissons
 ---
 
-This is a Quarto website.
+:::::: columns
+::: {.column width="55%"}
+L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne cidredie artisanale du Finistère**, pour allier savoir-faire artisanaux et la qualité du terroir breton.
+:::
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {.column width="5%"}
+:::
+
+::: {.column width="40%"}
+![](img/cidre/kerne.jpeg)
+:::
+::::::
+
+:::::: columns
+::: {.column width="40%"}
+![](img/cidre/cidre.jpeg)
+:::
+
+::: {.column width="10%"}
+:::
+
+::: {.column width="50%"}
+## Les Cidres
+
+|                     |      |     |
+|:--------------------|:----:|:---:|
+| **Cidre brut**          | 75ml | 15€ |
+| **Cidre doux**          | 75ml | 15€ |
+| **Cidre rosé**          | 75ml | 17€ |
+| **Poiré**               | 75ml | 15€ |
+| **Cidre brut pression** | 20ml | 5€  |
+| **Cidre brut pression** | 20ml | 5€  |
+| **Chouchen bouteille**  | 75ml | 25€ |
+| **Chouchen verre**      | 20ml | 5€  |
+: {tbl-colwidths="[70, 15, 15]" .hover}
+:::
+::::::
+
+:::::: columns
+::: {.column width="50%"}
+## Les Soft
+
+|             |        |         |
+|:------------|:------:|:-------:|
+| Eau plate   |  1l    | Offert  |
+| Eau gazeuze |  1l    | Offert  |
+| Breizh-Cola |  30ml  | 2€      |
+| Sirop       |  20ml  | 2€      |
+| Thé         |  tasse | 2€      |
+| Café        |  75ml  | 2€      |
+
+: {tbl-colwidths="[70, 15, 15]" .hover}
+
+:::
+
+::: {.column width="10%"}
+:::
+
+::: {.column width="40%"}
+![](img/cidre/bols.jpeg)
+:::
+::::::
+
+
+Texte normal.
+
+<span class="text-primary">Texte en couleur principale</span>
+
+<span class="text-success">Texte en vert</span>
+
+<span class="text-danger">Texte en rouge</span>
+
+<span class="text-warning">Texte en orange</span>
+
+<span class="text-info">Texte en bleu clair</span>
+
+<span class="text-muted">Texte discret</span>
