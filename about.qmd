@@ -3,3 +3,6 @@ title: "About"
 ---
 
 About this site
+
+<!-- Les coordonnées de la Vigie-Crêperie sont : 
+48.841158, 2.360075 -->

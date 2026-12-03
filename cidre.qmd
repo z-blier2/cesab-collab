@@ -1,5 +1,5 @@
 ---
-title: <span class="text-primary">Nos boissons </span>
+title: Nos boissons
 ---
 
 :::::: columns
@@ -24,7 +24,7 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 :::
 
 ::: {.column width="50%"}
-# <span class="text-primary"> Les Cidres </span>
+## Les Cidres
 
 |                     |      |     |
 |:--------------------|:----:|:---:|
@@ -42,10 +42,10 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 
 :::::: columns
 ::: {.column width="50%"}
-# <span class="text-primary"> Les Soft </span>
+## Les Soft
 
 |             |        |         |
-|:**------------**|:------:|:-------:|
+|:------------|:------:|:-------:|
 | Eau plate   |  1l    | Offert  |
 | Eau gazeuze |  1l    | Offert  |
 | Breizh-Cola |  30ml  | 2€      |
