@@ -1,0 +1,31 @@
+---
+titre: "Qui sont les consommateurs ?"
+format: html
+---
+
+```{r}
+## Install packages ----
+# pak::local_install_deps()
+
+## Load packages & functions ----
+devtools::load_all()
+
+## Configuration Targets
+targets::tar_config_set(
+  store = "outputs/pipeline/", 
+  script = "analyses/pipeline.R"
+)
+
+targets::tar_make()
+```
+
+Des consommateurs gourmands oui ! Mais de quels ages ?
+```{r}
+summary(targets::tar_read("food_lover"))
+```
+
+Bec salé ou bec sucré ?
+```{r}
+summary(targets::tar_read("food_lover_salt_or_sugar"))
+```
+
