@@ -14,6 +14,8 @@ website:
         text: Les sucrées
       - href: cidre.qmd
         text: Les cidres
+      - href: contact.qmd
+        text: Contactez nous
   # body-footer:
   #   Cette page vous est proposée par <email>
   announcement: 
