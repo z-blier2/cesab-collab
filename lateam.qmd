@@ -1,0 +1,21 @@
+---
+title: "La team"
+format: html
+---
+
+# Rencontrez nous!
+
+```{dot}
+graph G {
+  layout=neato
+
+  Zoe [shape=diamond]
+  Ferdinand [shape=box]
+  Tiphaine [shape=circle]
+  Jonathan [shape = circle]
+  Marion [shape = circle]
+
+  Zoe -- {Jonathan, Ferdinand, Tiphaine, Marion} 
+  Ferdinand -- Serveur
+  }
+```
