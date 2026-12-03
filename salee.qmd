@@ -2,7 +2,11 @@
 title: "Les Crepes salées"
 ---
 
-Une recette ancestrale de galette transmise de générationn en génration. Galettes faites avec **amour** et beaucoup de **beurre** ! 
+<header>
+  <img src="img/Crepe_salee.jpg" alt="Description de l'en-tête" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
+</header>
+\
+Une recette ancestrale de galette transmise de générationn en génration. Galettes faites avec **amour** et beaucoup de **beurre** !
 
 ## Les incontournables
 Des classiques parmi les classiques
@@ -40,6 +44,16 @@ Pour les papilles les plus aiguisées
 - - ratatouille, oeuf, chèvre   
   - 5,5€
 
+- - saucisse de Guéméné, oignons confits
+  - 6€
+
 - - à composer sois même (5 ingrédients)  
   - 6€
+:::
+
+## La crêpe du moment !
+
+::: {.list-table header-rows=0}
+- - butternut, oignon, feta, roquette
+  - 5€
 :::
