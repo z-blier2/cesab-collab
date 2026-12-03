@@ -45,7 +45,7 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 # <span class="text-primary"> Les Soft </span>
 
 |             |        |         |
-|:**------------**|:------:|:-------:|
+|:------------|:------:|:-------:|
 | Eau plate   |  1l    | Offert  |
 | Eau gazeuze |  1l    | Offert  |
 | Breizh-Cola |  30ml  | 2€      |
