@@ -1,0 +1,16 @@
+Package: cesab-collab
+Title: Vigie-Creperie
+Version: 0.0.0.9000
+Authors@R: 
+    person("Marion", "Boisseaux", , "marionboiseaux@gmail.com", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0003-4998-8956"))
+Description: Creation d'un site web de la Vigie-creperie, qui recense toutes les crepes sucrees et salees proposees a la vente. 
+License: GPL (>= 3)
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    here,
+    utils
+Depends: 
+    ggplot2
