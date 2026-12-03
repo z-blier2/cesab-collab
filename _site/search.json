@@ -1,8 +1,8 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Vigie-Crêperie",
+    "objectID": "salee.html",
+    "href": "salee.html",
+    "title": "Les Crepes salées",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   },
@@ -14,23 +14,9 @@
     "text": "About this site"
   },
   {
-    "objectID": "TO-DO.html",
-    "href": "TO-DO.html",
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "Vigie-Crêperie",
-    "section": "",
-    "text": "Il nous faut : - Un nom de crêperie\n- La carte avec les différentes crêpes sucrées, salées, les cidres.\n- L’origine des farines (c’est important)."
-  },
-  {
-    "objectID": "TO-DO.html#ici-on-met-la-liste-des-idées-à-faire-ca-va-être-la-première-étape",
-    "href": "TO-DO.html#ici-on-met-la-liste-des-idées-à-faire-ca-va-être-la-première-étape",
-    "title": "Vigie-Crêperie",
-    "section": "",
-    "text": "Il nous faut : - Un nom de crêperie\n- La carte avec les différentes crêpes sucrées, salées, les cidres.\n- L’origine des farines (c’est important)."
-  },
-  {
-    "objectID": "salee.html",
-    "href": "salee.html",
-    "title": "Les Crepes salées",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   },
@@ -39,6 +25,34 @@
     "href": "sucree.html",
     "title": "Les crêpes sucrées",
     "section": "",
+    "text": "Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter.\n\nToutes nos crêpes sucrées sont disponibles sur froment ou sur blé noir"
+  },
+  {
+    "objectID": "cidre.html",
+    "href": "cidre.html",
+    "title": "Les cidres",
+    "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "TO-DO.html",
+    "href": "TO-DO.html",
+    "title": "Vigie-Crêperie",
+    "section": "",
+    "text": "Il nous faut : - Un nom de crêperie - La carte avec les différentes crêpes sucrées, salées, les cidres. - Une carte des fournisseurs (c’est important). - des données simulées"
+  },
+  {
+    "objectID": "TO-DO.html#ici-on-met-la-liste-des-idées-à-faire-ca-va-être-la-première-étape",
+    "href": "TO-DO.html#ici-on-met-la-liste-des-idées-à-faire-ca-va-être-la-première-étape",
+    "title": "Vigie-Crêperie",
+    "section": "",
+    "text": "Il nous faut : - Un nom de crêperie - La carte avec les différentes crêpes sucrées, salées, les cidres. - Une carte des fournisseurs (c’est important). - des données simulées"
+  },
+  {
+    "objectID": "sucree.html#les-incontournables",
+    "href": "sucree.html#les-incontournables",
+    "title": "Les crêpes sucrées",
+    "section": "Les incontournables",
+    "text": "Les incontournables\n\n\n\n\n\nLa Lise: Beurre-sucre\n\n\n\nLa Tiphaine: Beurre-sucre (supplément beurre)\n…\n\n\nLa Ferdi: Caramel beurre salé - chocolat\n\n\n\nLa Zoé: Beurre-sucre-citron\n\n\n\nLa Anaïs: Crème de marron\n\n\n\nLa Pauline: Chocolat noir\n\n\n\nLa Lucie: Frangipane"
   }
 ]
