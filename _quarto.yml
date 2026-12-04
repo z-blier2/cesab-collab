@@ -14,10 +14,15 @@ website:
         text: Les sucrées
       - href: cidre.qmd
         text: Les cidres
+      - href : lateam.qmd
+        text : La team
+      - href : analyses.qmd
+        text : Les gourmands
       - href: recrutement.qmd
         text: Recrutement
       - href: contact.qmd
-        text: Contactez nous
+        text: Contactez-nous
+
   # body-footer:
   #   Cette page vous est proposée par <email>
   announcement: 
