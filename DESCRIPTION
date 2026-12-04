@@ -12,6 +12,8 @@ Roxygen: list(markdown = TRUE)
 Imports: 
     glmmTMB,
     here,
-    utils
+    utils,
+    htmlwidgets,
+    leaflet
 Depends: 
     ggplot2
