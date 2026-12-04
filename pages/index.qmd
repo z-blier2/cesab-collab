@@ -2,6 +2,20 @@
 title: "Vigie-Crêperie"
 ---
 
-This is a Quarto website.
+Bienvenue sur le réseaux Vigie_Crêperie, le site qui recense toutes les crêperies de France!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+# Un réseau national !
+
+Vous pouvez trouvez celles qui sont ouvertes, bientôt ouvertes, et en cours de rénovation. Chaque **crêperie** propose les mêmes crêpes avec quelques variantes par région! 
+
+![](img/carte_france.png){fig-alt="Carte du réseau"}
+
+# Qui sommes nous ?
+
+Situé dans toute la France, la **Vigie-Crêperie** fut fondée en 2022 par Zoé. Avec de solides expériences au sein de restaurants dans le monde entier, elle atterrit à Montpellier pour une formation de pratiques en écologie numérique, au *CESAB*, et tomba sous le charme de la méthode reproductible. Elle a l'idée de reproduire de façon transparente toutes les recettes de crêpes de sa grand-mère, qu'elle développera à travers la France entière grâce à ses associés: Tiphaine, Ferdinand, Joanthan et Marion.
+ 
+**Zoé** puise ses inspirations de sa Bretagne natale : la farine de blé noir, les cidres, le beurre demi-sel y sont directement importés. *"J'ai toujours mis un point d'orgue à l'authenticité"* mentionne **Zoé** qui nous rappelle l'importance qu'a la tradition à ses yeux.
+​​
+Aujourd'hui, la team a developpé un immense réseau de crêperie d'une quarantaine de restaurants, qui peut accueillir le public en été et en hiver. 
+
+Le service est assuré en continu de **11H30 à 23h du lundi au samedi**.

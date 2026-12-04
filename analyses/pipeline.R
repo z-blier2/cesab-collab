@@ -33,5 +33,5 @@ list(
 
     tar_target(formatted_suppliers_data, command = format_coord(suppliers_data))
 
-    
+    tar_target(suppliers_map, command = make_suppliers_map(formatted_suppliers_data))
 )
