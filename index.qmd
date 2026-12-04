@@ -4,7 +4,11 @@ title: "Vigie-Crêperie"
 
 Bienvenue sur le réseaux Vigie_Crêperie, le site qui recense toutes les crêperies de France!
 
+Vous pouvez trouvez celles qui sont ouvertes, bientôt ouvertes, et en cours de rénovation. Chaque **crêperie** propose les mêmes crêpes avec quelques variantes par région! 
+
 ```{r, echo=FALSE}
 source(here::here("analyses", "contact_webpage.R"))
-create_interactive_map(longitude=longitude, latitude=latitude)
+create_interactive_map_france(longitude=longitude, latitude=latitude)
 ```
+
+

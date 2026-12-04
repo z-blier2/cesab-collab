@@ -3,12 +3,42 @@
 # set up de la carte de France des Crêperies
 #
 ###################################################################
+#set seed 
+set.seed(4)
 
 #function to construct the map
 source(here::here("R", "interactive_map.R"))
 
 #data 
-source(here::here("data", ""))
-localisation <- read.csv("")
+localisation <- read.csv("table/20230823-communes-departement-region.csv")
+nom <- read.csv("table/restaurants-noms.csv", sep = ";")
+ouverture <- c("Ouvert", "Bientôt ouvert", "Rénovation")
+  
+lat_random <- sample(localisation$latitude, size=45, replace = F)
+long_random <- sample(localisation$longitude, size=45, replace = F)
+etiquette <- sample(x = nom$Nom.restaurant, size = 45, replace = F)
+ouverture_bis <- sample(x= ouverture, size = 45, replace = T)
 
-lat_random <- sample
+data <- cbind(lat_random, long_random, etiquette, ouverture_bis)
+
+df <- as.data.frame(data)
+df$lng <- as.numeric(df$long_random)
+df$lat <- as.numeric(df$lat_random)
+
+#color
+pal <- colorFactor(palette = c("orange", "green", "red"), domain = df$ouverture_bis)
+
+#carte des crepes
+legend_colors <- pal(unique(df$ouverture_bis))
+legend_labels <- unique(df$ouverture_bis)  
+
+m<- leaflet(df) %>%
+  addTiles() %>%
+  addCircleMarkers(lng = ~lng, lat = ~lat, color = pal(ouverture_bis), label = ~etiquette)%>%
+  addLegend(
+    position = "bottomleft",
+    colors = legend_colors,
+    labels = legend_labels,
+    title = "Ouverture des restaurants"
+  )
+
