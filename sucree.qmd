@@ -13,13 +13,13 @@ Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter. D'ap
 ::: {.column width="80%"}
 |                                          |     |
 |------------------------------------------|-----|
-| La Lise: Beurre-sucre               |     |
-| La Tiphaine: Beurre-sucre (supplément beurre)   | ... |
-| La Ferdi: Caramel beurre salé - chocolat |     |
-| La Zoé: Beurre-sucre-citron              |     |
-| La Anaïs: Crème de marron                |     |
-| La Pauline: Chocolat noir             |     |
-| La Lucie: Frangipane           |     |
+| La Lise: Beurre-sucre               |  3  |
+| La Tiphaine: Beurre-sucre (supplément beurre)   |  3.50  |
+| La Ferdi: Caramel beurre salé - chocolat |  4  |
+| La Zoé: Beurre-sucre-citron              |  4  |
+| La Anaïs: Crème de marron                |  3  |
+| La Pauline: Chocolat noir             |  3  |
+| La Lucie: Frangipane           |  5  |
 :::
 
 ::: {.column width="20%"}
@@ -37,6 +37,6 @@ Spécialités du pays Bigouden, les kouign **ne sont pas des pancakes**. Contrai
 
 |                                          |     |
 |------------------------------------------|-----|
-| Sucre              |     |
-| Caramel              |     |
-| Chocolat              |     |
+| Sucre              |  2.5  |
+| Caramel              |  3  |
+| Chocolat              |  3  |
