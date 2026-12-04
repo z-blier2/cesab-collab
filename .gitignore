@@ -1,8 +1,8 @@
-
-/.quarto/
 **/*.quarto_ipynb
+*.html
 _site
 .quarto
-README_files/
-outputs/
+.vscode
+README_files
+outputs
 
