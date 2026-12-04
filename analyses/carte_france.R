@@ -26,19 +26,21 @@ df$lng <- as.numeric(df$long_random)
 df$lat <- as.numeric(df$lat_random)
 
 #color
-pal <- colorFactor(palette = c("orange", "green", "red"), domain = df$ouverture_bis)
+pal <- leaflet::colorFactor(palette = c("orange", "green", "red"), domain = df$ouverture_bis)
 
 #carte des crepes
 legend_colors <- pal(unique(df$ouverture_bis))
 legend_labels <- unique(df$ouverture_bis)  
 
-m<- leaflet(df) %>%
-  addTiles() %>%
-  addCircleMarkers(lng = ~lng, lat = ~lat, color = pal(ouverture_bis), label = ~etiquette)%>%
-  addLegend(
+(m<- leaflet::leaflet(df) %>%
+  leaflet::addTiles() %>%
+  leaflet::addCircleMarkers(lng = ~lng, lat = ~lat, color = pal(ouverture_bis), label = ~etiquette)%>%
+  leaflet::addLegend(
     position = "bottomleft",
     colors = legend_colors,
     labels = legend_labels,
     title = "Ouverture des restaurants"
-  )
+  ))
+
+mapview::mapshot(m, file = "img/carte_france.png")
 
