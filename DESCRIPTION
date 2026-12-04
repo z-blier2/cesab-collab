@@ -16,8 +16,8 @@ Imports:
     sf,
     tidyr,
     tmap,
-    utils
-    dplyr
+    utils,
+    dplyr,
     leaflet, 
     visreg
 Depends: 
