@@ -8,14 +8,11 @@ Bienvenue sur le réseaux Vigie-Crêperie, le site qui recense toutes les crêpe
 
 Vous pouvez trouvez celles qui sont ouvertes, bientôt ouvertes, et en cours de rénovation. Chaque **crêperie** propose les mêmes crêpes avec quelques variantes par région! 
 
-<<<<<<< HEAD:pages/index.qmd
-![](/img/carte_france.png){fig-alt="Carte du réseau"}
-=======
-```{r, echo=FALSE}
+```{r}
+#| echo=FALSE
 source(here::here("analyses", "carte_france.R"))
 carte_france()
 ```
->>>>>>> origin/jonathan:index.qmd
 
 
 # Qui sommes nous ?
