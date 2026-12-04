@@ -10,6 +10,11 @@ Vous pouvez trouvez celles qui sont ouvertes, bientôt ouvertes, et en cours de 
 
 ![](img/carte_france.png){fig-alt="Carte du réseau"}
 
+```{r}
+source(here::here("analyses", "carte_france.R"))
+carte_france()
+```
+
 # Qui sommes nous ?
 
 Situé dans toute la France, la **Vigie-Crêperie** fut fondée en 2022 par Zoé. Avec de solides expériences au sein de restaurants dans le monde entier, elle atterrit à Montpellier pour une formation de pratiques en écologie numérique, au *CESAB*, et tomba sous le charme de la méthode reproductible. Elle a l'idée de reproduire de façon transparente toutes les recettes de crêpes de sa grand-mère, qu'elle développera à travers la France entière grâce à ses associés: Tiphaine, Ferdinand, Joanthan et Marion.
