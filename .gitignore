@@ -1,5 +1,3 @@
-
-/.quarto/
 **/*.quarto_ipynb
 _site/
 .quarto
@@ -7,3 +5,5 @@ README_files/
 outputs/
 *.html
 site_libs/
+.vscode
+/.quarto/

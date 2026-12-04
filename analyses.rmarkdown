@@ -1,0 +1,31 @@
+---
+titre: "Les gourmands"
+format: html
+---
+
+```{r include = FALSE}
+## Install packages ----
+# pak::local_install_deps()
+
+## Load packages & functions ----
+devtools::load_all()
+
+## Configuration Targets
+targets::tar_config_set(
+  store = "outputs/pipeline/", 
+  script = "analyses/pipeline.R"
+)
+targets::tar_make()
+```
+
+## Qui sont les plus gourmands ?
+### Tableau de résultats
+```{r echo = FALSE}
+targets::tar_read("tab_food_lover")
+```
+
+### Visualisation des résultats
+```{r echo = FALSE}
+targets::tar_read("save_plot_age")
+```
+

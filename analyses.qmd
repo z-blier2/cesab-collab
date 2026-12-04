@@ -26,5 +26,5 @@ targets::tar_read("tab_food_lover")
 
 ### Visualisation des résultats
 ```{r echo = FALSE}
-targets::tar_read("plot_age")
+targets::tar_read("save_plot_age")
 ```
