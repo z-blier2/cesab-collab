@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>analyses – Vigie-Crêperie</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-484c3ce2624adb1ec18b7fe7b2f9b89f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../img/logo_vn.jpeg" alt="" class="navbar-logo light-content">
+    <img src="../img/logo_vn.jpeg" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Vigie-Crêperie</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../pages/index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pages/salee.html"> 
+<span class="menu-text">Les salées</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pages/sucree.html"> 
+<span class="menu-text">Les sucrées</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pages/cidre.html"> 
+<span class="menu-text">Les cidres</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pages/contact.html"> 
+<span class="menu-text">Contactez nous</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <div id="quarto-announcement" data-announcement-id="0bab42b9bfc44fda1db0e70ea759d539" class="alert alert-primary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong>Ouverture prochaine</strong> La vigie-crêperie ouvrira prochainement ses portes. Soyez patient.es!</p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Install packages ----</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">local_install_deps</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ Loading metadata database</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>✔ Loading metadata database ... done</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code></code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code> </code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>→ Package library at '/home/runner/work/_temp/Library'.</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>→ The package (0 B) is cached.</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>✔ All system requirements are already installed.</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>  </code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ No downloads are needed</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ Installing system requirements</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ Executing `sudo sh -c apt-get -y update`</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Hit:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute InRelease</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Hit:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates InRelease</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Hit:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-backports InRelease</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Hit:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security InRelease</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Hit:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Reading package lists...</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ Executing `sudo sh -c apt-get -y install libx11-dev git libcurl4-openssl-dev libssl-dev cmake make libuv1-dev libgit2-dev zlib1g-dev libglpk-dev libxml2-dev pandoc libpng-dev libfreetype6-dev libjpeg-dev libtiff-dev libwebp-dev libabsl-dev libgdal-dev gdal-bin libgeos-dev libproj-dev libsqlite3-dev libicu-dev libfontconfig1-dev libfribidi-dev libharfbuzz-dev libudunits2-dev`</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Reading package lists...</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Building dependency tree...</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Reading state information...</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>libx11-dev is already the newest version (2:1.8.13-1ubuntu0.1).
+git is already the newest version (1:2.56.1-0ppa1~ubuntu26.04.1).
+libcurl4-openssl-dev is already the newest version (8.18.0-1ubuntu2.8).
+libssl-dev is already the newest version (3.5.5-1ubuntu3.8).
+cmake is already the newest version (4.2.3-2ubuntu2).
+make is already the newest version (4.4.1-3).
+libuv1-dev is already the newest version (1.51.0-2ubuntu1).
+libgit2-dev is already the newest version (1.9.1+ds-1ubuntu1.3).
+zlib1g-dev is already the newest version (1:1.3.dfsg+really1.3.1-1ubuntu3.2).
+libglpk-dev is already the newest version (5.0-2build1).
+libxml2-dev is already the newest version (2.15.2+dfsg-0.1ubuntu0.3).
+pandoc is already the newest version (3.7.0.2+ds-1).
+libpng-dev is already the newest version (1.6.57-1ubuntu0.1).
+libfreetype-dev is already the newest version (2.14.2+dfsg-1ubuntu0.2).
+libjpeg-dev is already the newest version (8c-2ubuntu12).
+libtiff-dev is already the newest version (4.7.0-3ubuntu5.2).
+libwebp-dev is already the newest version (1.5.0-0.1build1).
+libabsl-dev is already the newest version (20260107.0-4).
+libgdal-dev is already the newest version (3.12.2+dfsg-1build2).
+gdal-bin is already the newest version (3.12.2+dfsg-1build2).
+libgeos-dev is already the newest version (3.14.1-2).
+libproj-dev is already the newest version (9.7.1-1).
+libsqlite3-dev is already the newest version (3.46.1-9ubuntu0.5).
+libicu-dev is already the newest version (78.2-2ubuntu1).
+libfontconfig1-dev is already the newest version (2.17.1-3ubuntu1).
+libfribidi-dev is already the newest version (1.0.16-5).
+libharfbuzz-dev is already the newest version (12.3.2-2).
+libudunits2-dev is already the newest version (2.2.28-8).
+Solving dependencies...</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>0 upgraded, 0 newly installed, 0 to remove and 28 not upgraded.</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>✔ 168 deps: kept 168 [7.6s]</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Load packages &amp; functions ----</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">load_all</span>(<span class="st">"."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ Loading cesab-collab</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Loading required package: leaflet</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Loading required package: tarchetypes</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Loading required package: targets</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Configuration Targets</span></span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>targets<span class="sc">::</span><span class="fu">tar_config_set</span>(</span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">store =</span> <span class="st">"outputs/pipeline/"</span>, </span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">script =</span> <span class="st">"analyses/pipeline.R"</span></span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a>targets<span class="sc">::</span><span class="fu">tar_make</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>+ data_customer dispatched
+✔ data_customer completed [33ms, 16.48 kB]
++ data_customer_with_age dispatched
+✔ data_customer_with_age completed [5ms, 18.06 kB]
++ food_lover dispatched
+✔ food_lover completed [1.4s, 233.05 kB]
+✔ ended pipeline [1.6s, 3 completed, 0 skipped]</code></pre>
+</div>
+</div>
+<p>Des consommateurs gourmands oui ! Mais de quels ages ?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(targets<span class="sc">::</span><span class="fu">tar_read</span>(<span class="st">"food_lover"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> Family: poisson  ( log )
+Formula:          tot_crepes ~ age + dep
+Data: data
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   3833.9    4334.5   -1814.9    3629.9       898 
+
+
+Conditional model:
+                            Estimate Std. Error z value Pr(&gt;|z|)    
+(Intercept)                 1.052920   0.155509   6.771 1.28e-11 ***
+age                        -0.001096   0.001015  -1.080   0.2802    
+depAisne                    0.350688   0.234598   1.495   0.1350    
+depAllier                   0.066666   0.239507   0.278   0.7807    
+depAlpes-de-Haute-Provence -0.037608   0.265350  -0.142   0.8873    
+depAlpes-Maritimes          0.275604   0.232970   1.183   0.2368    
+depArdèche                  0.295794   0.239869   1.233   0.2175    
+depArdennes                 0.070906   0.232715   0.305   0.7606    
+depAriège                  -0.111741   0.261177  -0.428   0.6688    
+depAube                    -0.365328   0.285723  -1.279   0.2010    
+depAude                    -0.192716   0.279888  -0.689   0.4911    
+depAveyron                 -0.024987   0.253814  -0.098   0.9216    
+depBas-Rhin                 0.060742   0.232365   0.261   0.7938    
+depBouches-du-Rhône        -0.188328   0.225016  -0.837   0.4026    
+depCalvados                 0.232682   0.254002   0.916   0.3596    
+depCantal                   0.069778   0.213254   0.327   0.7435    
+depCharente                 0.168535   0.275678   0.611   0.5410    
+depCharente-Maritime        0.212572   0.244569   0.869   0.3848    
+depCher                    -0.092138   0.250470  -0.368   0.7130    
+depCorrèze                  0.146558   0.291972   0.502   0.6157    
+depCorse-du-Sud             0.023690   0.250761   0.094   0.9247    
+depCôte-d'Or                0.113495   0.207758   0.546   0.5849    
+depCôtes-d'Armor           -0.080600   0.237150  -0.340   0.7340    
+depCreuse                  -0.147476   0.247388  -0.596   0.5511    
+depDeux-Sèvres              0.288611   0.205867   1.402   0.1609    
+depDordogne                -0.071372   0.270571  -0.264   0.7919    
+depDoubs                   -0.259776   0.274545  -0.946   0.3440    
+depDrôme                   -0.224484   0.223222  -1.006   0.3146    
+depEssonne                  0.009431   0.219950   0.043   0.9658    
+depEure                     0.178927   0.207779   0.861   0.3892    
+depEure-et-Loir             0.132173   0.234763   0.563   0.5734    
+depFinistère               -0.017285   0.226520  -0.076   0.9392    
+depGard                    -0.167190   0.257524  -0.649   0.5162    
+depGers                     0.021019   0.220055   0.096   0.9239    
+depGironde                 -0.385550   0.315738  -1.221   0.2220    
+depGuadeloupe               0.249931   0.201613   1.240   0.2151    
+depGuyane                  -0.497128   0.350340  -1.419   0.1559    
+depHaut-Rhin                0.010413   0.261291   0.040   0.9682    
+depHaute-Corse              0.067471   0.221533   0.305   0.7607    
+depHaute-Garonne            0.122429   0.211236   0.580   0.5622    
+depHaute-Loire              0.166363   0.239293   0.695   0.4869    
+depHaute-Marne             -0.166100   0.257568  -0.645   0.5190    
+depHaute-Saône             -0.008083   0.292680  -0.028   0.9780    
+depHaute-Savoie             0.088442   0.253762   0.349   0.7274    
+depHaute-Vienne             0.294168   0.230359   1.277   0.2016    
+depHautes-Alpes             0.488617   0.279812   1.746   0.0808 .  
+depHautes-Pyrénées         -0.089192   0.299038  -0.298   0.7655    
+depHauts-de-Seine           0.306456   0.223232   1.373   0.1698    
+depHérault                  0.039316   0.285703   0.138   0.8905    
+depIlle-et-Vilaine         -0.163020   0.241749  -0.674   0.5001    
+depIndre                    0.208509   0.237226   0.879   0.3794    
+depIndre-et-Loire          -0.063955   0.234493  -0.273   0.7851    
+depIsère                    0.132429   0.250489   0.529   0.5970    
+depJura                     0.173987   0.239607   0.726   0.4678    
+depLa Réunion               0.203839   0.218712   0.932   0.3513    
+depLandes                  -0.027137   0.226558  -0.120   0.9047    
+depLoir-et-Cher            -0.049554   0.315734  -0.157   0.8753    
+depLoire                   -0.251529   0.274762  -0.915   0.3600    
+depLoire-Atlantique        -0.063834   0.279806  -0.228   0.8195    
+depLoiret                   0.248946   0.241851   1.029   0.3033    
+depLot                      0.111683   0.234609   0.476   0.6340    
+depLot-et-Garonne          -0.236109   0.315682  -0.748   0.4545    
+depLozère                   0.001816   0.245179   0.007   0.9941    
+depMaine-et-Loire           0.101641   0.280109   0.363   0.7167    
+depManche                  -0.321460   0.350334  -0.918   0.3588    
+depMarne                   -0.092123   0.218484  -0.422   0.6733    
+depMartinique              -0.007561   0.221510  -0.034   0.9728    
+depMayenne                 -0.201688   0.244468  -0.825   0.4094    
+depMayotte                  0.128132   0.241786   0.530   0.5962    
+depMeurthe-et-Moselle       0.086061   0.224734   0.383   0.7018    
+depMeuse                    0.071223   0.226782   0.314   0.7535    
+depMorbihan                -0.381645   0.298989  -1.276   0.2018    
+depMoselle                 -0.176000   0.257315  -0.684   0.4940    
+depNièvre                   0.241168   0.234947   1.026   0.3047    
+depNord                     0.583187   0.299291   1.949   0.0513 .  
+depOise                    -0.028304   0.232340  -0.122   0.9030    
+depOrne                    -0.007955   0.226822  -0.035   0.9720    
+depParis                    0.201433   0.269811   0.747   0.4553    
+depPas-de-Calais           -0.069856   0.230476  -0.303   0.7618    
+depPuy-de-Dôme             -0.176536   0.250784  -0.704   0.4815    
+depPyrénées-Atlantiques    -0.030227   0.239437  -0.126   0.8995    
+depPyrénées-Orientales      0.384103   0.292055   1.315   0.1885    
+depRhône                   -0.073795   0.299635  -0.246   0.8055    
+depSaône-et-Loire           0.101462   0.254104   0.399   0.6897    
+depSarthe                  -0.119676   0.261121  -0.458   0.6467    
+depSavoie                  -0.049300   0.247439  -0.199   0.8421    
+depSeine-et-Marne          -0.104897   0.232391  -0.451   0.6517    
+depSeine-Maritime           0.029401   0.251087   0.117   0.9068    
+depSeine-Saint-Denis        0.020873   0.306860   0.068   0.9458    
+depSomme                    0.206698   0.223109   0.926   0.3542    
+depTarn                    -0.362264   0.274600  -1.319   0.1871    
+depTarn-et-Garonne         -0.063339   0.224758  -0.282   0.7781    
+depTerritoire de Belfort    0.034400   0.234665   0.147   0.8835    
+depVal-d'Oise               0.070192   0.226730   0.310   0.7569    
+depVal-de-Marne             0.015479   0.230722   0.067   0.9465    
+depVar                     -0.203995   0.279808  -0.729   0.4660    
+depVaucluse                 0.047105   0.269798   0.175   0.8614    
+depVendée                   0.040028   0.234922   0.170   0.8647    
+depVienne                   0.035731   0.251561   0.142   0.8871    
+depVosges                  -0.129187   0.253838  -0.509   0.6108    
+depYonne                   -0.008237   0.236770  -0.035   0.9722    
+depYvelines                 0.143312   0.232455   0.617   0.5376    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
+</div>
+</div>
+<p>Bec salé ou bec sucré ?</p>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
