@@ -65,7 +65,7 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 :::
 ::::::
 
-
+<!-- 
 Texte normal.
 
 <span class="text-primary">Texte en couleur principale</span>
@@ -78,4 +78,4 @@ Texte normal.
 
 <span class="text-info">Texte en bleu clair</span>
 
-<span class="text-muted">Texte discret</span>
+<span class="text-muted">Texte discret</span> -->
