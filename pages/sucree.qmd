@@ -23,7 +23,7 @@ Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter. D'ap
 :::
 
 ::: {.column width="20%"}
-![](img/crepe_sucre.png){fig-alt="Image de crêpe sucrée" fig-align="center"}
+![](/img/crepe_sucre.png){fig-alt="Image de crêpe sucrée" fig-align="center"}
 :::
 
 ::::
@@ -33,7 +33,7 @@ Découvrez nos recettes de crêpes sucrées, pour le dessert ou le goûter. D'ap
 
 Spécialités du pays Bigouden, les kouign **ne sont pas des pancakes**. Contrairement à leurs homologues anglo-saxons qui contiennent de la levure chimique, l'utilisation de la levure boulangère leur confère un moelleux unique et un goût brioché caractéristique.
 
-![](img/kouign.png){fig-alt="Image de kouing"}
+![](/img/kouign.png){fig-alt="Image de kouing"}
 
 |                                          |     |
 |------------------------------------------|-----|

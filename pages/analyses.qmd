@@ -1,14 +1,14 @@
 ---
-titre: "Qui sont les consommateurs ?"
+titre: "Les gourmands"
 format: html
 ---
 
-```{r}
+```{r include = FALSE}
 ## Install packages ----
-pak::local_install_deps()
+# pak::local_install_deps()
 
 ## Load packages & functions ----
-devtools::load_all(".")
+devtools::load_all()
 
 ## Configuration Targets
 targets::tar_config_set(
@@ -19,13 +19,15 @@ targets::tar_config_set(
 targets::tar_make()
 ```
 
-Des consommateurs gourmands oui ! Mais de quels ages ?
-```{r}
-summary(targets::tar_read("food_lover"))
+## Qui sont les plus gourmands ?
+### Tableau de résultats
+```{r echo = FALSE}
+targets::tar_read("tab_food_lover")
 ```
 
-Bec salé ou bec sucré ?
-```{r}
+### Visualisation des résultats
 
-```
-
+WIP
+<!-- ```{r echo = FALSE}
+targets::tar_read("plot_age")
+``` -->

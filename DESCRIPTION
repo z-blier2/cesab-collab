@@ -10,6 +10,16 @@ Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
+    here,
+    htmlwidgets,
+    leaflet,
+    sf,
+    tmap,
+    utils,
+    dplyr,
+    leaflet, 
+    visreg,
+    modelsummary,
     data.table,
     devtools,
     dplyr,

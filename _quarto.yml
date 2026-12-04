@@ -21,6 +21,10 @@ website:
         text: Les cidres
       - href: pages/contact.qmd
         text: Contactez nous
+      - href: pages/lateam.qmd
+        text: La Team
+      - href: pages/recrutement.qmd
+        text: Rejoignez-nous
   # body-footer:
   #   Cette page vous est proposée par <email>
   announcement: 
@@ -36,6 +40,7 @@ format:
       - minty
     css: styles.css
     toc: false
+
 
 
 

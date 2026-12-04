@@ -5,6 +5,10 @@ format: html
 
 Nous cherchons un nouveau serveur/seurveuse pour assurer le service! 
 
+<header>
+  <img src="img/recrutement.png" alt="" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
+</header>
+
 - Type de contrat: CDI
 - Horaires: 35 H
 
