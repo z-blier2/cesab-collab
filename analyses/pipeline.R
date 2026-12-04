@@ -16,6 +16,21 @@ list(
 
     tar_target(
         name = "food_lover",
-        command = food_lover_models(data_customer_with_age)
+        command = food_lover_model(data_customer_with_age)
+    ),
+
+    tar_target(
+        name = "tab_food_lover",
+        command = tab_food_lover_model(food_lover)
     )
+
+    # tar_target(
+    #     name = "plot_age",
+    #     command = plot_food_lover_age(food_lover)
+    # )
+
+    # tar_target(
+    #     name = "save_plot_age",
+    #     command = save_plot(plot_age)
+    # )
 )
