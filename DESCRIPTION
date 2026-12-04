@@ -10,10 +10,17 @@ Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
+    data.table,
+    devtools,
+    dplyr,
     glmmTMB,
     here,
-    utils,
-    htmlwidgets,
-    leaflet
+    knitr,
+    pak,
+    quarto,
+    rmarkdown,
+    tidyr
 Depends: 
-    ggplot2
+    leaflet,
+    tarchetypes,
+    targets
