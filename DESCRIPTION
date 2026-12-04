@@ -14,12 +14,23 @@ Imports:
     htmlwidgets,
     leaflet,
     sf,
-    tidyr,
     tmap,
     utils,
     dplyr,
     leaflet, 
     visreg,
-    modelsummary
+    modelsummary,
+    data.table,
+    devtools,
+    dplyr,
+    glmmTMB,
+    here,
+    knitr,
+    pak,
+    quarto,
+    rmarkdown,
+    tidyr
 Depends: 
-    ggplot2
+    leaflet,
+    tarchetypes,
+    targets

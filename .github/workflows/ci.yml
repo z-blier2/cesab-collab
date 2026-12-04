@@ -3,12 +3,12 @@ name: R-CI Pipeline
 on:
   push:
     branches: [ main]
-  pull_request:
-    branches: [ main ]
 
 jobs:
   rendering_site:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       #Create R en virtual machine
       - name: Set up R
