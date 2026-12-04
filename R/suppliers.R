@@ -59,12 +59,25 @@ make_suppliers_map <- function(df) {
   bbox <- sf::st_as_sfc(bbox)
 
   map <- tmap::tm_shape(france, bbox = bbox) +
-    tmap::tm_polygons(fill = "#78c2ad",
-col = NULL) +
-  tmap::tm_shape(df_sf) +
-    tmap::tm_dots(size = 0.5, fill = "#f3969a") +
-    tmap::tm_text("supplier_name", ymod = -0.8) +
+    tmap::tm_polygons(fill = "#78c2ad", col = NULL) +
+    tmap::tm_shape(df_sf) +
+    tmap::tm_dots(size = 0.5, fill = "#f8f9fa") +
+    tmap::tm_text("supplier_name", ymod = -0.8, col = "#343a40", size = 0.5) +
     tmap::tm_layout(frame = F)
 
-  map
+  return(map)
+}
+
+#' save_map
+#'
+#' @param map
+#'
+#' @returns 
+#'
+#'
+save_map <- function(map) {
+  tmap::tmap_save(map,
+    file = here::here("outputs", "suppliers_map.jpeg"),
+    width = 2000,
+    height = 1200)
 }
