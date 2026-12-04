@@ -18,5 +18,6 @@ Imports:
     tidyr,
     tmap,
     utils
+    dplyr
 Depends: 
     ggplot2
