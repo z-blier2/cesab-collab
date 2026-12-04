@@ -1,28 +1,22 @@
 project:
   type: website
+  execute-dir: project
 
 website:
   title: "Vigie-Crêperie"
   navbar:
     logo: img/logo_vn.jpeg
     left:
-      - href: index.qmd
+      - href: pages/index.qmd
         text: Home
-      - href: salee.qmd
+      - href: pages/salee.qmd
         text: Les salées
-      - href: sucree.qmd
+      - href: pages/sucree.qmd
         text: Les sucrées
-      - href: cidre.qmd
+      - href: pages/cidre.qmd
         text: Les cidres
-      - href : lateam.qmd
-        text : La team
-      - href : analyses.qmd
-        text : Les gourmands
-      - href: recrutement.qmd
-        text: Recrutement
-      - href: contact.qmd
-        text: Contactez-nous
-
+      - href: pages/contact.qmd
+        text: Contactez nous
   # body-footer:
   #   Cette page vous est proposée par <email>
   announcement: 
@@ -35,10 +29,7 @@ website:
 format:
   html:
     theme:
-        light: flatly
-        dark: darkly
-    mainfont: cursive
-    fontsize: medium
+      - minty
     css: styles.css
     toc: false
 
