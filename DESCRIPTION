@@ -14,6 +14,7 @@ Imports:
     here,
     utils,
     htmlwidgets,
-    leaflet
+    leaflet,
+    dplyr
 Depends: 
     ggplot2

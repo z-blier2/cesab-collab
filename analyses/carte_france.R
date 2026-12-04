@@ -5,6 +5,7 @@
 ###################################################################
 
 carte_france <- function() {
+  library(leaflet)
   #set seed
   set.seed(4)
 
@@ -37,20 +38,24 @@ carte_france <- function() {
   legend_colors <- pal(unique(df$ouverture_bis))
   legend_labels <- unique(df$ouverture_bis)
 
-  (m <- leaflet::leaflet(df) %>%
-    leaflet::addTiles() %>%
+  m <- leaflet::leaflet(df) |>
+    leaflet::addProviderTiles(providers$Esri.WorldStreetMap) |>
+    leaflet::addTiles() |>
     leaflet::addCircleMarkers(
       lng = ~lng,
       lat = ~lat,
       color = pal(ouverture_bis),
       label = ~etiquette
-    ) %>%
+    ) |>
     leaflet::addLegend(
       position = "bottomleft",
       colors = legend_colors,
       labels = legend_labels,
       title = "Ouverture des restaurants"
-    ))
+    )
+
   return(m)
 }
+
 #mapview::mapshot(m, file = "img/carte_france.png")
+
