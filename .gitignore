@@ -1,9 +1,18 @@
 **/*.quarto_ipynb
 _site/
 .quarto
+<<<<<<< HEAD
 README_files/
 outputs/
 *.html
 site_libs/
 .vscode/
 build/
+=======
+.vscode
+README_files
+outputs
+
+
+/.quarto/
+>>>>>>> origin/jonathan

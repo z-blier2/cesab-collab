@@ -17,7 +17,6 @@ Imports:
     tmap,
     utils,
     dplyr,
-    leaflet, 
     visreg,
     modelsummary,
     data.table,
@@ -33,4 +32,4 @@ Imports:
 Depends: 
     leaflet,
     tarchetypes,
-    targets
+    targetsf

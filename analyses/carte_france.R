@@ -40,7 +40,6 @@ carte_france <- function() {
 
   m <- leaflet::leaflet(df) |>
     leaflet::addProviderTiles(providers$Esri.WorldStreetMap) |>
-    leaflet::addTiles() |>
     leaflet::addCircleMarkers(
       lng = ~lng,
       lat = ~lat,
@@ -56,6 +55,3 @@ carte_france <- function() {
 
   return(m)
 }
-
-#mapview::mapshot(m, file = "img/carte_france.png")
-
