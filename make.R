@@ -1,8 +1,7 @@
-dir.create(here::here("R"))
-dir.create(here::here("analyses"))
+# Pour créer le site web en local lancer ce script
 
-## Ajout du package leaflet ----
-usethis::use_package(package = "leaflet", type = "Imports")
+# ## Ajout du package leaflet ----
+# usethis::use_package(package = "leaflet", type = "Imports")
 
 ## Installation des packages manquants ----
 pak::local_install_deps()

@@ -5,10 +5,10 @@ format: html
 
 ```{r}
 ## Install packages ----
-# pak::local_install_deps()
+pak::local_install_deps()
 
 ## Load packages & functions ----
-devtools::load_all()
+devtools::load_all(".")
 
 ## Configuration Targets
 targets::tar_config_set(

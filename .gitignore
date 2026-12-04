@@ -7,3 +7,4 @@ README_files/
 outputs/
 *.html
 site_libs/
+.vscode/
