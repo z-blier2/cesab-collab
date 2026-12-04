@@ -1,11 +1,16 @@
 ---
-title: "Contactez nous"
+title: "Contactez-nous"
 ---
 
-This is a Quarto website.
+**Notre maître-crêpier** : Ferdinan Petit (ferdinand.petit\@mnhn.fr)
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+**Relations avec les producteurs** : Zoé Blier (zoe.blier\@mnhn.fr)
 
+**Gourmandise des consommateurs** : Tiphaine Devaux (tiphaine.devaux\@mnhn.fr)
+
+**Gestion des ressources humaines** : Marion Boisseaux (marionboisseaux\@gmail.com)
+
+**Pour tout autre renseignements** : Jonathan Monsinjon (jonathan.monsinjon\@gmail.com)
 
 ```{r, echo=FALSE}
 source(here::here("analyses", "contact_webpage.R"))

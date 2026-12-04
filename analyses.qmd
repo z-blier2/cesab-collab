@@ -26,6 +26,6 @@ summary(targets::tar_read("food_lover"))
 
 Bec salé ou bec sucré ?
 ```{r}
-summary(targets::tar_read("food_lover_salt_or_sugar"))
+
 ```
 

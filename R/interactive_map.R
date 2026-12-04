@@ -7,7 +7,7 @@
 create_interactive_map <- function(longitude, latitude) {
   library(leaflet)
   map <- leaflet() |>
-    addTiles() |>
+    addProviderTiles(providers$Esri.WorldStreetMap) |>
     addMarkers(lng = longitude, lat = latitude) |>
     setView(longitude, latitude, zoom = 15)
   return(map)

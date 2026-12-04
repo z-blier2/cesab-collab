@@ -6,7 +6,5 @@
 
 source(here::here("R", "interactive_map.R"))
 
-longitude <- 2.357146
-latitude <- 48.840834
-
-
+longitude <- 2.360075
+latitude <- 48.841158

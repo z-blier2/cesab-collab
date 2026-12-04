@@ -10,7 +10,10 @@ Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
+    glmmTMB,
     here,
-    utils
+    utils,
+    htmlwidgets,
+    leaflet
 Depends: 
     ggplot2
