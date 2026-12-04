@@ -2,6 +2,9 @@ project:
   type: website
   execute-dir: project
   output-dir: build
+  resources:
+    - img/
+    - data/
 
 website:
   title: "Vigie-Crêperie"
