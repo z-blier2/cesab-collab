@@ -1,5 +1,5 @@
 ---
-title: "Les Crêpes salées"
+title: Les Crêpes salées
 ---
 
 <header>
