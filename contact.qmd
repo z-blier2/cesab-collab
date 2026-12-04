@@ -1,7 +1,14 @@
 ---
-title: "Contactez-nous"
+title: "Contactez-nous !"
 ---
 
+:::: columns
+
+::: {.column width="20%"}
+![](img/contact_us.jpg)
+:::
+
+::: {.column width="100%"}
 **Notre maître-crêpier** : Ferdinan Petit (ferdinand.petit\@mnhn.fr)
 
 **Relations avec les producteurs** : Zoé Blier (zoe.blier\@mnhn.fr)
@@ -11,8 +18,10 @@ title: "Contactez-nous"
 **Gestion des ressources humaines** : Marion Boisseaux (marionboisseaux\@gmail.com)
 
 **Pour tout autre renseignements** : Jonathan Monsinjon (jonathan.monsinjon\@gmail.com)
+:::
 
 ```{r, echo=FALSE}
 source(here::here("analyses", "contact_webpage.R"))
 create_interactive_map(longitude=longitude, latitude=latitude)
 ```
+::::
