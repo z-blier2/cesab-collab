@@ -7,7 +7,7 @@
 #' @export
 #' @examples
 #'
-food_lover_model <- function(data) {
+food_lover_models <- function(data) {
   model <- glm(
     tot_crepes ~ age,
     data = data,

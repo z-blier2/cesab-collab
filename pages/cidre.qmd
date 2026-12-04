@@ -11,13 +11,13 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 :::
 
 ::: {.column width="40%"}
-![](img/cidre/kerne.jpeg)
+![](/img/cidre/kerne.jpeg)
 :::
 ::::::
 
 :::::: columns
 ::: {.column width="40%"}
-![](img/cidre/cidre.jpeg)
+![](/img/cidre/cidre.jpeg)
 :::
 
 ::: {.column width="10%"}
@@ -61,7 +61,7 @@ L'ensemble de nos cidre proviennent de la cidrerie Kerné, **la plus ancienne ci
 :::
 
 ::: {.column width="40%"}
-![](img/cidre/bols.jpeg)
+![](/img/cidre/bols.jpeg)
 :::
 ::::::
 

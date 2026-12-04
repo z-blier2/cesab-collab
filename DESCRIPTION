@@ -19,6 +19,7 @@ Imports:
     utils,
     dplyr,
     leaflet, 
-    visreg
+    visreg,
+    modelsummary
 Depends: 
     ggplot2

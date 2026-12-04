@@ -2,13 +2,13 @@
 title: "Vigie-Crêperie"
 ---
 
-Bienvenue sur le réseaux Vigie_Crêperie, le site qui recense toutes les crêperies de France!
+Bienvenue sur le réseaux Vigie-Crêperie, le site qui recense toutes les crêperies du réseau Vigie-Crêperie en France!
 
 # Un réseau national !
 
 Vous pouvez trouvez celles qui sont ouvertes, bientôt ouvertes, et en cours de rénovation. Chaque **crêperie** propose les mêmes crêpes avec quelques variantes par région! 
 
-![](img/carte_france.png){fig-alt="Carte du réseau"}
+![](/img/carte_france.png){fig-alt="Carte du réseau"}
 
 
 # Qui sommes nous ?
@@ -20,3 +20,11 @@ Situé dans toute la France, la **Vigie-Crêperie** fut fondée en 2022 par Zoé
 Aujourd'hui, la team a developpé un immense réseau de crêperie d'une quarantaine de restaurants, qui peut accueillir le public en été et en hiver. 
 
 Le service est assuré en continu de **11H30 à 23h du lundi au samedi**.
+
+# Nos fournisseurs
+
+**Le meilleur, et rien que le meilleur**\
+
+Carte en voie d'amélioration
+
+![](/img/suppliers_map.jpeg){fig-alt="Carte des fournisseurs"}

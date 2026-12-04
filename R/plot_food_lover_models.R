@@ -7,9 +7,8 @@
 #' @export
 #' @examples
 plot_food_lover_age <- function(model) {
-  x <- visreg::visreg(model, "age", scale = "response")
+  return(visreg::visreg(model, "age", scale = "response"))
   # return(plot(model$data$nb_crepes_salee, model$data$age))
-  return(x)
 }
 
 #' Save plot food lover age

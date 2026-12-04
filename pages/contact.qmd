@@ -3,7 +3,7 @@ title: "Contactez-nous !"
 ---
 
 ::::{.column width="20%"}
-![](img/contact_us.jpg)
+![](../img/contact_us.jpg)
 ::::
 
 **Notre maître-crêpier** : Ferdinan Petit (ferdinand.petit\@mnhn.fr)

@@ -3,7 +3,7 @@ title: Les Crêpes salées
 ---
 
 <header>
-  <img src="img/Crepe_salee.jpg" alt="Description de l'en-tête" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
+  <img src="/img/Crepe_salee.jpg" alt="Description de l'en-tête" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
 </header>
 \
 Une recette ancestrale de galette transmise de générationn en génration. Galettes faites avec **amour** et beaucoup de **beurre** !
