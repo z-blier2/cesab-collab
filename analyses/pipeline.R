@@ -19,9 +19,9 @@ list(
     tar_target(
         name = "food_lover",
         command = food_lover_models(data_customer_with_age)
-    ),
+    )
 
-    # SUPPLIERS MAPPING ##########################################################
+     # SUPPLIERS MAPPING ##########################################################
 
     tar_target(
         name = raw_suppliers_data,
@@ -34,4 +34,5 @@ list(
     tar_target(formatted_suppliers_data, command = format_coord(suppliers_data))
 
     tar_target(suppliers_map, command = make_suppliers_map(formatted_suppliers_data))
+
 )
