@@ -32,4 +32,4 @@ Imports:
 Depends: 
     leaflet,
     tarchetypes,
-    targetsf
+    target
